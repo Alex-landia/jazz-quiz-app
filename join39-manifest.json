@@ -1,0 +1,35 @@
+{
+  "name": "jazz-guitarist-quiz",
+  "displayName": "Jazz Guitarist Quiz",
+  "description": "Test your knowledge of legendary jazz guitarists. Get random questions about famous jazz musicians and their styles. Perfect for music lovers and jazz enthusiasts.",
+  "version": "1.0.0",
+  "category": "fun",
+  "apiEndpoint": "https://YOUR_RAILWAY_URL/api/jazz-quiz",
+  "httpMethod": "POST",
+  "auth": {
+    "type": "none"
+  },
+  "functionDefinition": {
+    "name": "jazz-guitarist-quiz",
+    "description": "Quiz the user about famous jazz guitarists. Ask a random question about jazz guitar legends with multiple choice answers. Call this when the user wants to test their knowledge of jazz guitarists or play a music trivia game.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": ["get_question", "check_answer"],
+          "description": "Either 'get_question' to get a new quiz question, or 'check_answer' to check the user's answer"
+        },
+        "answer": {
+          "type": "string",
+          "description": "The user's answer (guitarist name) - required when action is 'check_answer'"
+        },
+        "correct_answer": {
+          "type": "string",
+          "description": "The correct answer from the question - required when action is 'check_answer'"
+        }
+      },
+      "required": ["action"]
+    }
+  }
+}
