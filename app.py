@@ -35,6 +35,11 @@ GUITARISTS = {
         "era": "1980s-present",
         "style": "Rock fusion",
         "nationality": "American"
+    },
+    "John McLaughlin": {
+        "era": "1960s-present",
+        "style": "Jazz fusion",
+        "nationality": "British"
     }
 }
 
